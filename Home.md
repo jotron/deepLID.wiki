@@ -3,5 +3,6 @@
 #### Scopes
 - webserver
 - model
-- data
+- data collection
+- data analysis
 
